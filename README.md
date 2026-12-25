@@ -14,6 +14,14 @@ All lots, measurements and plate conditions are synthetic. The model is a simpli
 - `SOURCES.md`: source-to-mechanism table, invented fixtures and modeling limitations.
 - `Dockerfile`: dependency environment.
 
+## Package status
+
+| Stage | What to expect from `practice.py` |
+|---|---|
+| On download | It stops at the unimplemented starter and exits with code 1. That is the expected first run. |
+| After you replace `app/solver.py` | It prints metrics for the one disclosed practice case. |
+| Private | The held-out cases and the grader. The practice runner does not include them. |
+
 ## Use
 
 ```sh
@@ -21,9 +29,13 @@ docker build -t virtual-lab-vector-copy-number .
 docker run --rm virtual-lab-vector-copy-number python3 /app/practice.py
 ```
 
+**Expected on an unchanged checkout:** `session failed: solver exited without submitting`, followed by `NotImplementedError`. Reaching this message shows that the image built and the simulator started.
+
 The starter raises `NotImplementedError`; the practice runner reports metrics once `solver.py` submits a result.
 
-## Execution evidence
+## Private reference check
+
+This result depends on private files and cannot be reproduced from this checkout.
 
 In a local Docker run of the grader, a reference solution was accepted on 8 of 8 held-out cases (reward 1) and the unchanged starter scored 0. These are local simulator results. No blind solver trial or external review has been run, and nothing here is validated against laboratory data. A fixed acquisition plan is a valid solution, so the task does not require adaptivity.
 
