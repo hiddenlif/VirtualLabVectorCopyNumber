@@ -1,6 +1,24 @@
-# Virtual Lab Task: Digital PCR Vector Copy Number
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="Virtual Lab Task: Digital PCR Vector Copy Number. Schematic drawing of three panels packed with small circles, some solid, some open and a few divided in half">
+</picture>
+</h1>
+
+<p align="center"><a href="TASK.md"><b>Task</b></a> · <a href="#package-status"><b>Status</b></a> · <a href="#use"><b>Run</b></a> · <a href="app/"><b>Files</b></a></p>
 
 Allocate digital PCR wells across three synthetic DNA lots, choose dilution (DNA input), controls and culture time, and use the returned partition counts to estimate integrated vector copies per cell-equivalent and decide whether each lot supports an integration claim. Choices change the simulated counts and use up a well budget, DNA stock and virtual days.
+
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/guide-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/guide-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/guide-dark.svg">
+  <img src="docs/repository/guide.svg" width="100%" alt="Digital PCR simulation. 1 practice case, public simulator. 8 held out, private evaluation.">
+</picture>
+
+**On download.** The public runner has one practice case. The published 8/8 is a private reference result for a separate set of cases.
 
 **Task type:** Interactive simulated experimentation. **Version:** 1.0.0.
 
@@ -37,7 +55,7 @@ The starter raises `NotImplementedError`; the practice runner reports metrics on
 
 This result depends on private files and cannot be reproduced from this checkout.
 
-In a local Docker run of the grader, a reference solution was accepted on 8 of 8 held-out cases (reward 1) and the unchanged starter scored 0. These are local simulator results. No blind solver trial or external review has been run, and nothing here is validated against laboratory data. A fixed acquisition plan is a valid solution, so the task does not require adaptivity.
+In a local Docker run of the grader, a reference solution was accepted on 8 of 8 held-out cases (reward 1) and the unchanged starter scored 0. These are local simulator results. The project has had no blind solver trial or external review. It lacks validation against laboratory data. A fixed acquisition plan is a valid solution, so the task does not require adaptivity.
 
 ## Reference and verifier
 
